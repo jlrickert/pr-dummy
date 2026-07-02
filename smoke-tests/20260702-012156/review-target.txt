@@ -1,0 +1,5 @@
+Smoke review target
+===================
+
+This additional file makes the generated PR change multiple files so the
+webhook path exercises multi-file PR loading.
