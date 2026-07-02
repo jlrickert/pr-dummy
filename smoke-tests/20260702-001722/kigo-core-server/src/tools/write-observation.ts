@@ -5,6 +5,7 @@ const inputSchema = z.object({
   domain: z.string().describe("Category of the observation"),
   pattern: z.string().describe("Short identifier for the pattern"),
   description: z.string().describe("Detailed description of the pattern"),
+  confidence: z.number().min(0).max(1).describe("Confidence score between 0 and 1"),
   sourceTraceIds: z.array(z.string()).describe("Honeycomb trace IDs"),
 });
 

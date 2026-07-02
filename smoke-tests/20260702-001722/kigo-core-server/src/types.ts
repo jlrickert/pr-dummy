@@ -13,5 +13,6 @@ export interface ObservationInput {
   domain: string;
   pattern: string;
   description: string;
+  confidence: number;
   sourceTraceIds: string[];
 }
